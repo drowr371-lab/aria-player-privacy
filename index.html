@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — Aria Player</title>
+  <meta name="description" content="Политика конфиденциальности приложения Aria Player">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --accent: #7c4dff;
+      --bg: #f6f4fb;
+      --card: #ffffff;
+      --text: #1b1a22;
+      --muted: #6b6878;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e15;
+        --card: #1a1a24;
+        --text: #eceaf5;
+        --muted: #a8a4ba;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .logo {
+      flex: none;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #7c4dff, #d24bff);
+      box-shadow: 0 8px 22px rgba(124, 77, 255, .35);
+    }
+    .logo svg { width: 26px; height: 26px; fill: #fff; }
+    h1 { margin: 0; font-size: 24px; line-height: 1.25; }
+    .date { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+    main {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 28px 28px 12px;
+      box-shadow: 0 10px 30px rgba(20, 16, 40, .08);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    @media (max-width: 520px) {
+      main { padding: 20px 18px 6px; border-radius: 18px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round">
+            <path d="M37 46 L37 62" stroke="#fff"/>
+            <path d="M48.3 40 L48.3 68" stroke="#fff"/>
+            <path d="M59.6 43 L59.6 65" stroke="#fff"/>
+            <path d="M71 38 L71 70" stroke="#fff"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <h1>Политика конфиденциальности<br>Aria Player</h1>
+        <p class="date">Редакция от 31 декабря 2026 г.</p>
+      </div>
+    </header>
+
+    <main>
+      <h2>1. Общие положения</h2>
+      <p>«Aria Player» — аудиоплеер для Android и iOS. Настоящая Политика описывает,
+        какие сведения обрабатываются при использовании приложения. Приложение не
+        требует регистрации и не создаёт учётную запись.</p>
+
+      <h2>2. Какие данные обрабатываются</h2>
+      <p>Приложение работает локально. Список аудиофайлов (медиатека), обложки,
+        плейлисты, избранное и настройки хранятся только на устройстве пользователя
+        и не передаются разработчику или третьим лицам. Приложение не собирает имя,
+        номер телефона, e-mail, геолокацию и контакты, не ведёт аналитику и не
+        использует рекламные идентификаторы.</p>
+
+      <h2>3. Разрешения приложения</h2>
+      <ul>
+        <li><strong>Доступ к аудиофайлам</strong> — для отображения и воспроизведения
+          музыки на устройстве.</li>
+        <li><strong>Уведомления</strong> — для кнопок управления воспроизведением в
+          шторке и на экране блокировки.</li>
+        <li><strong>Доступ к сети</strong> — для воспроизведения потоков по ссылкам,
+          которые пользователь указал сам.</li>
+        <li><strong>Работа в фоне</strong> — для продолжения воспроизведения при
+          свёрнутом приложении.</li>
+      </ul>
+      <p>Отказ в разрешении ограничивает только соответствующую функцию.</p>
+
+      <h2>4. Передача данных третьим лицам</h2>
+      <p>Разработчик не получает и не передаёт данные третьим лицам. При
+        воспроизведении потока приложение обращается напрямую к адресу, указанному
+        пользователем; обработка такого запроса на стороне сервиса регулируется
+        политикой этого сервиса.</p>
+
+      <h2>5. Реклама и аналитика</h2>
+      <p>В версии 1.0.0 рекламные и аналитические SDK не используются. Если в
+        будущих версиях появится реклама или аналитика, Политика будет обновлена до
+        их подключения, а пользователю будет предложено ознакомиться с изменениями.</p>
+
+      <h2>6. Хранение и удаление данных</h2>
+      <p>Все данные хранятся на устройстве. Удаление приложения удаляет плейлисты,
+        избранное и настройки; файлы медиатеки при этом не затрагиваются.
+        Импортированные копии файлов хранятся в каталоге приложения и удаляются
+        вместе с ним.</p>
+
+      <h2>7. Дети</h2>
+      <p>Приложение не собирает персональные данные и не предназначено для
+        целенаправленного сбора информации о детях. Возрастная маркировка — 0+.
+        Приложение может воспроизводить только те файлы, которые находятся на
+        устройстве пользователя, либо потоки по ссылкам, указанным пользователем.</p>
+
+      <h2>8. Изменения Политики</h2>
+      <p>Актуальная редакция публикуется по постоянному адресу в интернете и
+        доступна в приложении: Настройки → О приложении → Политика
+        конфиденциальности.</p>
+
+      <h2>9. Контакты</h2>
+      <p>Вопросы по обработке данных направляйте разработчику по контактам,
+        указанным в карточке приложения в магазине RuStore.</p>
+    </main>
+
+    <footer>Aria Player · Политика конфиденциальности</footer>
+  </div>
+</body>
+</html>
